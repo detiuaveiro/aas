@@ -2,7 +2,7 @@
 title: Practial Project AAS
 author: Mário Antunes
 institute: Universidade de Aveiro
-date: November 30, 2023
+date: November 29, 2024
 ---
 
 # Introduction
@@ -26,7 +26,8 @@ In Section [Deadline and Repository](#deadline-and-repository) you can find more
 
 # Deadline and Repository
 
-The project should be delivered through this [link](https://classroom.github.com/a/kJV2ohdI). All of the resources should be accessible through the repository (if there are issues with files larger than 100 Mb, please contact the professor).
+The project should be delivered through this [link](https://classroom.github.com/a/oRVeUWxj). 
+All of the resources should be accessible through the repository (if there are issues with files larger than 100 Mb, please contact the professor).
 
 The repository should contain:
 
@@ -37,7 +38,7 @@ The repository should contain:
 The work can be done individually or in pairs. 
 Please use your student number as the project/team name.
 
-The deadline for the project is 09/01/2024 at 11:59.
+The deadline for the project is 14/01/2025 at 23:59.
 
 # Resources
 
@@ -52,4 +53,5 @@ It is exptected that the list of resources increases as time progresses.
 6. [JOE Sandbox - Analyses Overview](https://www.joesandbox.com/analysispaged/0)
 7. [Malware Bazaar](https://bazaar.abuse.ch/browse/)
 8. [E-Mail Header Analyzer (MHA)](https://github.com/gcsuaveiro/email-header-analyzer)
-9. [Unveiling Network Threats: Anomaly Detection in Intrusion Detection Systems](https://github.com/detiuaveiro/anomaly_dectection_ids)
+9. [E-Mail Headar SPAM detection example](https://www.kaggle.com/code/maharshipandya/email-spam-classification-98)
+10. [Unveiling Network Threats: Anomaly Detection in Intrusion Detection Systems](https://github.com/detiuaveiro/anomaly_dectection_ids)
